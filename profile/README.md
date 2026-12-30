@@ -11,6 +11,7 @@
 [![Follow JVconseil on Mastodon](https://img.shields.io/mastodon/follow/110950122046692405)](https://mastodon.social/@JVconseil "Follow JVconseil@mastodon.social on Mastodon")
 [![Follow JV-conseil on GitHub](https://img.shields.io/github/followers/JV-conseil?label=JV-conseil&style=social)](https://github.com/JV-conseil "Follow JV-conseil on GitHub")
 [![Follow JV-conseil on Bluesky](https://img.shields.io/bluesky/posts/jv-conseil.dev?label=JV-conseil)](https://bsky.app/profile/jv-conseil.dev "Follow JV-conseil on Bluesky")
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=JV-conseil.JV-conseil&right_color=yellow)
 
 <img src="https://github-readme-stats.vercel.app/api?username=JV-conseil&show_icons=true&theme=slateorange" alt="GitHub Stats" align="right" />
 
@@ -20,10 +21,9 @@ _Python 🐍 Django • PostgreSQL 🐘 JavaScript • Node.js • Azure Cloud �
 
 Greater Paris Metropolitan Region, France 🇫🇷
 
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=JV-conseil.JV-conseil&right_color=yellow)
-
 📈 **With over two decades of experience** in the tech industry, I am a seasoned Full Stack Developer, Web App Architect, and DevOps Specialist based in the Greater Paris Metropolitan Region.
 
 👨‍💻 **My expertise spans Python** (Django), JavaScript (Node.js), PostgreSQL, and Azure Cloud platforms, alongside strengths in Natural Language Processing (NLP), API development, and ETL processes. I have a solid background in version control systems like Git (GitHub) and specialize in designing, developing, and deploying scalable web applications and robust cloud infrastructure. Collaborating with cross-functional teams on user-centric approach, I deliver innovative solutions tailored to strategic and operational objectives with a focus on excellence, performance, and client satisfaction.
 
 <a href="https://www.jv-conseil.dev" target="_blank" rel="me noopener noreferrer" title="Julien Vieillefont • Senior Full Stack Developer and Tech Lead"><img src="https://img.shields.io/badge/%E2%96%BA-Read%20more-%23907f14?label=%E2%96%BA&labelColor=yellow&color=gray" alt="Julien Vieillefont • Senior Full Stack Developer and Tech Lead"></a>
+
