@@ -26,4 +26,4 @@ Greater Paris Metropolitan Region, France 🇫🇷
 
 👨‍💻 **My expertise spans Python** (Django), JavaScript (Node.js), PostgreSQL, and Azure Cloud platforms, alongside strengths in Natural Language Processing (NLP), API development, and ETL processes. I have a solid background in version control systems like Git (GitHub) and specialize in designing, developing, and deploying scalable web applications and robust cloud infrastructure. Collaborating with cross-functional teams on user-centric approach, I deliver innovative solutions tailored to strategic and operational objectives with a focus on excellence, performance, and client satisfaction.
 
-<a href="https://www.jv-conseil.dev" target="_blank" rel="me noopener noreferrer" title="Julien Vieillefont Senior Full Stack Developer and Tech Lead">&#9658;&nbsp;Read more...</a>
+![Julien Vieillefont • Senior Full Stack Developer and Tech Lead](https://img.shields.io/badge/%E2%96%BA-Read%20more-%23907f14?label=%E2%96%BA&labelColor=yellow&color=gray&link=https%3A%2F%2Fwww.jv-conseil.dev&link=Julien%20Vieillefont%20%E2%80%A2%20Senior%20Full%20Stack%20Developer%20and%20Tech%20Lead)
